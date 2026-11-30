@@ -1,7 +1,7 @@
 {
     "name": "apiverve/institutionalholdings",
     "description": "Institutional Holdings returns SEC Form 13F holdings: every position a fund manager reported for a quarter, with shares, value, portfolio weight, put/call, discretion and voting authority, plus the quarter-over-quarter change on every position. Look up a manager by CIK or name, or reverse it and list every institution holding a ticker or CUSIP.",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "type": "library",
     "license": "MIT",
     "authors": [
